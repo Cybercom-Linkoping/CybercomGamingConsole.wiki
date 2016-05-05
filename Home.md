@@ -1,11 +1,4 @@
 Welcome to the CybercomGamingConsole wiki!
 
-# Components
-
-# C.H.I.P. links
-
-# Wifi settings
-
-# Connections
-
-# I2C/SMbus
+See the subpages for more information.  
+Username/password for the C.H.I.P.: chip/chip

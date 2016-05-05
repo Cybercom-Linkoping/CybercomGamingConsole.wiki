@@ -1,0 +1,23 @@
+# GPIO
+
+See <http://docs.getchip.com/#how-the-system-sees-gpio>
+
+# About I2C/SMbus
+
+<https://www.kernel.org/doc/Documentation/i2c/smbus-protocol>  
+Interfacing an I2C device from the command line:  
+Use commands provided by package i2c-tools. Devices should be readily available (/dev/i2c-1 and /dev/i2c-2)  
+<http://linux.die.net/man/8/i2cdetect>  
+<http://linux.die.net/man/8/i2cget>  
+<http://linux.die.net/man/8/i2cset>  
+Interfacing an I2C/SMbus device from a C program:  
+<https://xgoat.com/wp/2007/11/11/using-i2c-from-userspace-in-linux/>  
+
+# About the A/D-converter (ADS1015)
+
+Datasheet: <http://www.ti.com.cn/cn/lit/ds/symlink/ads1015.pdf>  
+Goal: Do one-shot readings at specific intervals (maybe 100 ms)  
+To do that, one needs to write to the config register (0x01) and then read from the conversion register (0x00).  
+`sudo i2cset -y 1 0x48 0x01 <value> w`  
+`sudo i2cget -y 1 0x48 0x00 w`  
+where 1 is the bus number and 0x48 the address of the A/D-converter

@@ -12,6 +12,7 @@ Use commands provided by package i2c-tools. Devices should be readily available 
 <http://linux.die.net/man/8/i2cget>  
 <http://linux.die.net/man/8/i2cset>  
 Interfacing an I2C/SMbus device from a C program:  
+<https://www.kernel.org/doc/Documentation/i2c/dev-interface>  
 <https://xgoat.com/wp/2007/11/11/using-i2c-from-userspace-in-linux/>  
 
 # About the A/D-converter (ADS1015)

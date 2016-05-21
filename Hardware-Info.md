@@ -7,6 +7,7 @@ See <http://docs.getchip.com/#how-the-system-sees-gpio>
 <https://www.kernel.org/doc/Documentation/i2c/smbus-protocol>  
 Interfacing an I2C device from the command line:  
 Use commands provided by package i2c-tools. Devices should be readily available (/dev/i2c-1 and /dev/i2c-2)  
+<http://elinux.org/Interfacing_with_I2C_Devices>
 <http://linux.die.net/man/8/i2cdetect>  
 <http://linux.die.net/man/8/i2cget>  
 <http://linux.die.net/man/8/i2cset>  

@@ -1,3 +1,10 @@
+# About the SoC (System on Chip)  
+
+Allwinner R8, datasheet and manual can be found here: <http://linux-sunxi.org/R8>  
+The source for the device tree can be found under: arch/arm/boot/dts/sun5i-r8-chip.dts in the kernel source.  
+The preflashed image and device tree is probably buildable with the CHIP SDK.
+TBD: Add version
+
 # GPIO
 
 See <http://docs.getchip.com/#how-the-system-sees-gpio>
@@ -23,3 +30,10 @@ To do that, one needs to write to the config register (0x01) and then read from 
 `sudo i2cset -y 1 0x48 0x01 <value> w`  
 `sudo i2cget -y 1 0x48 0x00 w`  
 where 1 is the bus number and 0x48 the address of the A/D-converter
+
+# About the screen
+
+General info about framebuffer: <https://en.wikipedia.org/wiki/Linux_framebuffer>  
+Info about the screen: <https://www.adafruit.com/product/2050> (sadly, instructions are for Arduino)  
+Datasheet: <https://cdn-shop.adafruit.com/datasheets/HX8357-D_DS_April2012.pdf>
+Instructions for Raspberry Pi (hopefully the same screen): <https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi> - how much can we use?  

@@ -3,7 +3,8 @@
 Allwinner R8, datasheet and manual can be found here: <http://linux-sunxi.org/R8>  
 The source for the device tree can be found under: arch/arm/boot/dts/sun5i-r8-chip.dts in the kernel source.  
 The preflashed image and device tree is probably buildable with the CHIP SDK.  
-TBD: Add version
+TBD: Add version  
+Chip hardware documentation (schematics etc): <https://github.com/NextThingCo/CHIP-Hardware>  
 
 # GPIO
 

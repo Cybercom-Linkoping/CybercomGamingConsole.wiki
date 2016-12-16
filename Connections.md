@@ -9,3 +9,6 @@
 ![Preparing](https://raw.githubusercontent.com/Cybercom-Linkoping/CybercomGamingConsole/master/images/buttons_unmounted.png)<br/>
 ![Mounted buttons](https://raw.githubusercontent.com/Cybercom-Linkoping/CybercomGamingConsole/master/images/buttons_mounted.png)<br/>
 ![Connected buttons](https://raw.githubusercontent.com/Cybercom-Linkoping/CybercomGamingConsole/master/images/buttons_connected.png)<br/>
+
+## Display  
+![Display connections](https://raw.githubusercontent.com/Cybercom-Linkoping/CybercomGamingConsole/master/images/displayconnections.png)

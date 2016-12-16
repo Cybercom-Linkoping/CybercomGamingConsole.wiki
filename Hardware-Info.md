@@ -38,3 +38,20 @@ General info about framebuffer: <https://en.wikipedia.org/wiki/Linux_framebuffer
 Info about the screen: <https://www.adafruit.com/product/2050> (sadly, instructions are for Arduino)  
 Datasheet: <https://cdn-shop.adafruit.com/datasheets/HX8357-D_DS_April2012.pdf>  
 Instructions for Raspberry Pi (hopefully the same screen): <https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi> - how much can we use?  
+
+## Instruction for the display
+
+![Back of the display](https://raw.githubusercontent.com/Cybercom-Linkoping/CybercomGamingConsole/master/images/display_back.png)  
+
+1. Solder the blob where the arrow points to in the picture above.  
+2. Connect the pins in the corner (red marking) according to the "connections page" on this wiki.  
+3. Check out the branch "drimtajm" from this repo and go to folder linux: <https://github.com/Cybercom-Linkoping/CybercomGamingConsole/tree/drimtajm/linux>  
+4. Make sure, you have a Chip with kernel 4.4.13 (check with uname -a)  
+5. Copy the entire folder "4.4.13drimtajm+" to /lib/modules on your chip  
+6. Copy "config-4.4.13drimtajm+" and "System.map-4-4-13drimtajm+" to /boot on your chip  
+7. Copy "dtb-4.4.13drimtajm+" to /boot/sun5i-r8-chip.dtb (overwrite the existing file)  
+8. Copy "vmlinuz-4.4.13drimtajm+" to /boot/zImage (overwrite the existing file)  
+9. Reboot  
+  
+You should now be able to access the display through /dev/fb1.  
+There is an example file under src: <https://github.com/Cybercom-Linkoping/CybercomGamingConsole/blob/drimtajm/src/framebuffer_example.c> Just compile it and run the executable.

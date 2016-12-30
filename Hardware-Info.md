@@ -54,4 +54,12 @@ Instructions for Raspberry Pi (hopefully the same screen): <https://learn.adafru
 9. Reboot  
   
 You should now be able to access the display through /dev/fb1.  
-There is an example file under src: <https://github.com/Cybercom-Linkoping/CybercomGamingConsole/blob/drimtajm/src/framebuffer_example.c> Just compile it and run the executable.
+There is an example file under src: <https://github.com/Cybercom-Linkoping/CybercomGamingConsole/blob/drimtajm/src/framebuffer_example.c> Just compile it and run the executable.  
+
+### Update (2016-12-30)  
+New device tree blob for display support is <https://github.com/Cybercom-Linkoping/CybercomGamingConsole/tree/drimtajm/linux/sun5i-r8-chip.dtb>. Just copy it to /boot.  
+Then, you need to change the u-boot parameters. When the chip boots (connect serial cable), press any key when it says "Hit any key to stop autoboot". If you see a prompt like this: "=>", you have successfully entered u-boot. U-boot is our system's bootloader and it is responsible for loading the kernel. Documentation can be found here: <http://www.denx.de/wiki/publish/DULG/to-delete/UBootCommandLineInterface.html> There are a number of environment variables which can be printed with "printenv", but we only need to change the boot arguments.  
+Enter "setenv bootargs 'root=ubi0:rootfs rootfstype=ubifs rw earlyprintk ubi.mtd=4 console=tty0 console=ttyS0,115200 fbcon=rotate:1 fbcon=font:VGA8x16'" at the prompt, followed by "saveenv". Finally, enter "boot" which will boot the system. Done!  
+If your system tries to start into graphics mode, just uninstall the window manager lightdm ("sudo apt remove lightdm") and your chip will remain in the console.  
+Our display is 480 pixels wide and 320 pixels high, so with a font of 8x16, that gives us 60 columns and 20 lines for the console. The game ctris (get it with "git clone https://github.com/dominikhackl/ctris") requires 80 columns and 24 lines, so I modified it to be able to play in our console. You can find a git patch for it here: <https://github.com/Cybercom-Linkoping/CybercomGamingConsole/tree/drimtajm/linux/src>  
+Good luck and have fun!

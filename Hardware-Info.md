@@ -66,6 +66,6 @@ Good luck and have fun!
   
 ## Instructions for audio  
 
-Connect (see the connections page), install mpg123 (sudo apt-get install mpg123), download an mp3 and play it (mpg123 <your file>.mp3).  
+Connect (see the connections page), install mpg123 (sudo apt-get install mpg123), download an mp3 (wget <url>) and play it (mpg123 <your file>.mp3).  
 [Example mp3](http://www.natprov.nordiska.uu.se/digitalAssets/529/c_529436-l_3-k_01rottkort-fotboll-.mp3)  
 Volumne can be adjusted with amixer.

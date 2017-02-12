@@ -62,4 +62,10 @@ Then, you need to change the u-boot parameters. When the chip boots (connect the
 Enter "setenv bootargs 'root=ubi0:rootfs rootfstype=ubifs rw earlyprintk ubi.mtd=4 console=tty0 console=ttyS0,115200 fbcon=rotate:1 fbcon=font:VGA8x16'" at the prompt, followed by "saveenv". Finally, enter "boot" which will boot the system. Done!  
 If your system tries to boot into graphics mode, just uninstall the window manager lightdm ("sudo apt remove lightdm") and your chip will remain in the console.  
 Our display is 480 pixels wide and 320 pixels high, so with a font of 8x16, that gives us 60 columns and 20 lines for the console. The game ctris (get it with "git clone https://github.com/dominikhackl/ctris") requires 80 columns and 24 lines, so I modified it to be able to play in our console. You can find a git patch for it here: <https://github.com/Cybercom-Linkoping/CybercomGamingConsole/tree/drimtajm/linux/src>  
-Good luck and have fun!
+Good luck and have fun!  
+  
+## Instructions for audio  
+
+Connect (see the connections page), install mpg123 (sudo apt-get install mpg123), download an mp3 and play it (mpg123 <your file>.mp3).  
+[Example mp3](http://www.natprov.nordiska.uu.se/digitalAssets/529/c_529436-l_3-k_01rottkort-fotboll-.mp3)  
+Volumne can be adjusted with amixer.

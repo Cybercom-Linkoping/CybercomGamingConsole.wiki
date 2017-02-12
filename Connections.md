@@ -11,4 +11,7 @@
 ![Connected buttons](https://raw.githubusercontent.com/Cybercom-Linkoping/CybercomGamingConsole/master/images/buttons_connected.png)<br/>
 
 ## Display  
-![Display connections](https://raw.githubusercontent.com/Cybercom-Linkoping/CybercomGamingConsole/master/images/displayconnections.png)
+![Display connections](https://raw.githubusercontent.com/Cybercom-Linkoping/CybercomGamingConsole/master/images/displayconnections.png)  
+
+## Audio  
+![Audio connections](https://raw.githubusercontent.com/Cybercom-Linkoping/CybercomGamingConsole/master/images/speaker_connections.png)  

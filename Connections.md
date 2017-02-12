@@ -14,4 +14,4 @@
 ![Display connections](https://raw.githubusercontent.com/Cybercom-Linkoping/CybercomGamingConsole/master/images/displayconnections.png | width=640)  
 
 ## Audio  
-<img src="https://raw.githubusercontent.com/Cybercom-Linkoping/CybercomGamingConsole/master/images/speaker_connections.jpg" width=200%/>  
+<img src="https://raw.githubusercontent.com/Cybercom-Linkoping/CybercomGamingConsole/master/images/speaker_connections.jpg" width="2700"/>  
